@@ -1,0 +1,70 @@
+PART 5 — CALCULATING THE DERIVATIVE
+Narration Script
+Duration: ~65 seconds
+====================================================================
+
+[0s – 2s]
+We left with an important question:
+Can we calculate the slope of this tangent line mathematically?
+The answer is yes — and the tool we use is called the derivative.
+
+[2s – 5s]
+To find the derivative, we apply the limit definition of instantaneous velocity —
+the same expression we introduced in Part 4.
+
+[5s – 12s]
+Step one: start with the definition.
+  v(t) equals the limit as h approaches zero of
+  the quantity s(t + h) minus s(t), divided by h.
+
+This is the formal mathematical definition of the derivative.
+h represents a tiny interval of time — not zero, but approaching zero.
+
+[12s – 20s]
+Step two: substitute our function.
+Our distance function is s(t) equals t squared.
+So s(t + h) becomes (t + h) squared.
+
+We write the limit of (t + h) squared minus t squared, all divided by h.
+
+[20s – 29s]
+Step three: expand the bracket.
+(t + h) squared equals t squared plus 2th plus h squared.
+
+The expression inside the limit becomes:
+t squared plus 2th plus h squared, minus t squared, all divided by h.
+
+[29s – 37s]
+Step four: simplify.
+The t squared and negative t squared cancel each other out.
+We are left with the limit of (2th + h squared) divided by h.
+
+[37s – 46s]
+Step five: factor.
+Factor h out of the numerator: h times (2t + h), all divided by h.
+Since h is not zero — it is merely approaching zero — we can cancel h.
+The expression simplifies to the limit of (2t + h) as h approaches zero.
+
+[46s – 55s]
+Step six: take the limit.
+As h approaches zero, the term h disappears.
+We are left with simply 2t.
+
+[55s – 65s]
+And that is the derivative!
+  s prime of t equals 2t.
+
+At t equals 2 seconds:
+  s prime of 2 equals 2 times 2 equals 4 metres per second.
+
+This confirms exactly what we saw visually — the slope of the green tangent line
+at t equals 2 is 4 metres per second.
+
+This is the instantaneous velocity of the car at that precise moment.
+
+The power rule tells us that for any function t to the power n,
+the derivative is n times t to the power (n minus 1).
+Here, n equals 2, so the derivative of t squared is 2t — confirmed.
+
+====================================================================
+END OF PART 5 NARRATION

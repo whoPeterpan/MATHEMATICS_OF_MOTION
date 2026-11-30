@@ -1,0 +1,17 @@
+PART 1: THE HOOK
+Target Duration: ~35 seconds
+Scene Class: HookScene (scenes/part1_hook.py)
+
+[0:00 - 0:06] (Car enters and cruises along the road; speedometer appears)
+"Imagine driving a car."
+
+[0:06 - 0:14] (Car accelerates; digital speedometer reading climbs)
+"Its speed keeps changing as you accelerate or slow down.
+We can calculate the average speed over an entire journey quite easily."
+
+[0:14 - 0:23] (Animation freezes at a particular instant; question appears)
+"But what if we wanted to know the exact speed of the car at one particular instant?
+How can mathematics measure something that happens in an instant?"
+
+[0:23 - 0:35] (Transition to clean coordinate plane; title & subtitle appear, then clear)
+"The answer lies in a powerful concept called derivatives."

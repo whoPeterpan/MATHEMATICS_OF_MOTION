@@ -1,0 +1,24 @@
+PART 2: UNDERSTANDING RATE OF CHANGE
+Target Duration: ~40 seconds
+Scene Class: RateOfChangeScene (scenes/part2_rate_of_change.py)
+
+[0:00 - 0:08] (Car moves along a road with timer and distance counter)
+"To understand how speed works mathematically, let's track both time and distance as a car moves along a road.
+Notice that as time passes, the distance travelled increases — and it increases faster as the car speeds up."
+
+[0:08 - 0:15] (Transition to distance-vs-time graph; axes & s(t) = t² introduced)
+"We can represent this motion on a distance-versus-time graph, with time on the horizontal axis and distance on the vertical axis.
+Suppose the car's distance is given by the function s(t) = t²."
+
+[0:15 - 0:22] (Point moves along curve; Rate of Change definition & formula)
+"The rate of change tells us how quickly one quantity changes relative to another.
+Here, it is the change in distance divided by the change in time."
+
+[0:22 - 0:35] (Example from t = 1s to t = 2s; average velocity = 3 m/s)
+"For example, at t = 1 second, the car has travelled 1 metre.
+At t = 2 seconds, it has travelled 4 metres.
+Dividing the 3-metre change in distance by the 1-second change in time gives an average velocity of 3 metres per second.
+Notice that this is only the average over that one-second interval — not the exact speed at a single instant."
+
+[0:35 - 0:40] (Graph & two points (1,1) and (2,4) remain visible for Part 3)
+"To see what happens between these two points, let's connect them on the graph."

@@ -1,0 +1,26 @@
+PART 6 — REAL-LIFE INTERPRETATION AND CONCLUSION
+Narration Script
+Duration: ~35 seconds
+====================================================================
+
+[0s – 8.5s]
+Let's bring this back to the car on the road.
+When we freeze the motion at t equals 2 seconds, the speedometer reads 4.0 metres per second — the exact instantaneous velocity we calculated mathematically.
+
+[8.5s – 15s]
+On the distance-time graph, that 4 metres per second is the slope of the green tangent line touching the curve at t equals 2.
+
+[15s – 24.5s]
+To sum up the three core ideas:
+First, average rate of change is represented by the slope of a secant line.
+Second, instantaneous rate of change is represented by the slope of a tangent line.
+And third, the derivative measures instantaneous rate of change.
+
+[24.5s – 29.5s]
+Derivatives turn changing motion into something we can measure mathematically.
+
+[29.5s – 35.5s]
+Thank you for watching.
+
+====================================================================
+END OF PART 6 NARRATION

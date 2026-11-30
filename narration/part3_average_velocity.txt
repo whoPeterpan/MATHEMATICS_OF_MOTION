@@ -1,0 +1,24 @@
+PART 3: AVERAGE VELOCITY AND SECANT LINE
+Target Duration: ~55 seconds
+Scene Class: AverageVelocityScene (scenes/part3_average_velocity.py)
+
+[0:00 - 0:08] (Graph from Part 2; P = (2, 4) and Q = (3, 9) highlighted; secant line drawn)
+"Let's look closely at two points on our distance-time curve:
+point P at 2 seconds, 4 metres, and point Q at 3 seconds, 9 metres.
+If we draw a straight line connecting P and Q, we get what is called a secant line."
+
+[0:08 - 0:16] (Rise and run highlighted; average velocity = 5 m/s calculated)
+"To find the slope of this secant line, we measure the vertical change in distance — 9 minus 4, which is 5 metres —
+and divide by the horizontal change in time — 3 minus 2, which is 1 second.
+That gives an average velocity of 5 metres per second."
+
+[0:16 - 0:26] (Slope formula displayed)
+"In general, the slope m of the secant line between two times t₁ and t₂ is s(t₂) minus s(t₁), divided by t₂ minus t₁.
+So the slope of the secant line directly represents the average velocity over that time interval."
+
+[0:26 - 0:44] (Q slides closer to P; secant line tilts and average velocity updates)
+"Now watch what happens as we move point Q closer to point P, shrinking the time interval.
+As the interval gets smaller, the secant line rotates and the average velocity changes — getting closer to the true speed at t = 2."
+
+[0:44 - 0:55] (Hold on graph with P and Q very close; closing question appears)
+"What happens when these two points become extremely close?"

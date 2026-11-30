@@ -1,0 +1,54 @@
+PART 5 — THE MATHEMATICAL DERIVATION (WORKED EXAMPLE)
+Narration Script
+Duration: ~75 seconds
+====================================================================
+
+[0s – 7s]
+Now let's calculate the exact slope mathematically using first principles.
+We start with our distance function: s of t equals t squared.
+Here, h represents a small change in time—not equal to zero, but approaching zero.
+
+[7s – 13s]
+Step one: write down the definition of the derivative.
+s prime of t equals the limit as h approaches zero of s of t plus h minus s of t, all divided by h.
+
+[13s – 19s]
+Step two: substitute our function s of t equals t squared.
+That gives us the limit as h approaches zero of the quantity t plus h squared, minus t squared, divided by h.
+
+[19s – 25s]
+Step three: expand t plus h squared carefully.
+Remember, t plus h squared equals t squared plus 2th plus h squared.
+So the numerator becomes t squared plus 2th plus h squared minus t squared.
+
+[25s – 31s]
+Step four: simplify the numerator.
+The t squared and minus t squared cancel each other out, leaving just 2th plus h squared over h.
+
+[31s – 38s]
+Step five: factor h out of the numerator to get h times the quantity 2t plus h, divided by h.
+Because h is approaching zero without actually equalling zero, h is nonzero—so we can safely cancel h from the numerator and denominator!
+That leaves the limit as h approaches zero of 2t plus h.
+
+[38s – 44s]
+Step six: now apply the limit as h approaches zero.
+As h shrinks to zero, the h term vanishes, leaving s prime of t equals 2t.
+That is the derivative of t squared!
+
+[44s – 53s]
+Let's use this derivative to find the car's exact speed at t equals 2 seconds.
+Substitute t equals 2 into s prime of t equals 2t:
+s prime of 2 equals 2 times 2, which equals 4 metres per second.
+
+[53s – 68s]
+We can see this same result visually on our distance-time graph.
+With h equals 1, the orange secant line gives an average velocity of 5 metres per second.
+At h equals 0.5, it drops to 4.5 metres per second.
+At h equals 0.1, it reaches 4.1 metres per second.
+As h approaches zero, the average velocity approaches 4 metres per second, and the secant line converges directly onto the green tangent line.
+
+[68s – 75s]
+So at t equals 2 seconds, the instantaneous velocity of the car is exactly 4 metres per second.
+
+====================================================================
+END OF PART 5 NARRATION

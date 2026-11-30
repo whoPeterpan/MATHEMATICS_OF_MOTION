@@ -1,0 +1,3 @@
+# Narration scripts directory
+# Plain-text narration cues for each part go here as:
+#   part1_hook.txt, part2_rate_of_change.txt … part6_conclusion.txt
